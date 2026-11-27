@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate",
+  "description": "StudyMate – Smart Learning Platform for flashcards, interactive 3D study mode, multiple-choice quizzes, and adaptive learn mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

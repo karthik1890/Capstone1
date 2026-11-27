@@ -35,7 +35,7 @@ export default defineConfig(() => {
     },
    server: {
    allowedHosts: [
-    'capstone1-zqd8.onrender.com'
+    "capstone1-zqd8.onrender.com"
    ],
 
     hmr: process.env.DISABLE_HMR !== 'true',
